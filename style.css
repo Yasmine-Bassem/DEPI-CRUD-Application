@@ -1,0 +1,30 @@
+body {
+  background-color: #afb2b47b;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.app-container {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.empty-state {
+  padding: 40px 0;
+  color: #6c757d;
+  text-align: center;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #fb6ef9, #af70fd);
+}
+
+.action-btn {
+  transition: all 0.2s;
+}
+
+.action-btn:hover {
+  transform: scale(1.1);
+}
